@@ -28,9 +28,9 @@ Python-based simulation and analysis of quantum tunneling, demonstrating how par
 
 ## How To Run
 
-pip install numpy matplotlib scipy
-python Simulating_De_Broglie_Wavelength.py
-python Numerical_Solution_for_Wave_Function.py
+pip install numpy matplotlib scipy<br>
+python Simulating_De_Broglie_Wavelength.py<br>
+python Numerical_Solution_for_Wave_Function.py<br>
 python Tunneling_Probability_in_TFET_for_AI_Power_Savings.py
 
 
